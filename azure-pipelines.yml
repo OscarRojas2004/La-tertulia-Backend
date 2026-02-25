@@ -17,6 +17,6 @@ steps:
 
 - script: npm ci
   displayName: 'Install dependencies'
-
+#coment to test pipeline
 - script: npm test
   displayName: 'Run tests'
